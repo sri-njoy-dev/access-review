@@ -1,0 +1,51 @@
+finding_id,finding_type,rule_ref,system,account,person_id,evidence,severity,action
+F-001,LEAVER_ENABLED,AR-1,directory,aarti.deshpande,GCL-0181,Leaver exit 14-11-2026; directory enabled=TRUE; last logon 2026-11-21T16:41Z (22 Nov 22:11 IST).,High,Disable within 1 working day.
+F-002,LEAVER_ENABLED,AR-1,directory,harshad.shaikh,GCL-0182,Leaver exit 16-10-2026; directory enabled=TRUE; last logon 2026-10-16T11:02Z.,High,Disable within 1 working day.
+F-003,POST_EXIT_ACTIVITY,AR-2,directory,aarti.deshpande,GCL-0181,Last logon 2026-11-21T16:41Z = 22 Nov 2026 22:11 IST after exit 14-11-2026 23:59:59 IST.,Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-004,CONTRACTOR_EXPIRED,AR-3,directory,ext.seema.pujari,CTR-04,Contractor access_end 31-10-2026; directory enabled=TRUE; matched by work_email.,High,Disable within 1 working day and tell the sponsor.
+F-005,UNMATCHED_ACCOUNT,AR-6,directory,nikhil.more,,Enabled user account; display name Nikhil More matches no employee or contractor.,High,Disable within 1 working day unless an owner is found and recorded.
+F-006,UNMATCHED_ACCOUNT,AR-6,directory,test.booking,,Enabled user account; no HR or contractor match.,High,Disable within 1 working day unless an owner is found and recorded.
+F-007,DORMANT,AR-5,directory,anita.kumbhar,GCL-0146,Enabled; last logon 2026-06-14T03:41Z before 1 Sep 2026 00:00 IST.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-008,DORMANT,AR-5,directory,lakshmi.mane,GCL-0177,Enabled; last logon 2026-08-31T17:00Z before 1 Sep 2026 00:00 IST (18:30Z cutoff).,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-009,DORMANT,AR-5,directory,pooja.deshpande,GCL-0108,Enabled; last logon 2026-08-04T04:48Z.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-010,DORMANT,AR-5,directory,rajesh.desai,GCL-0073,Enabled; last logon 2026-06-17T14:24Z.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-011,DORMANT,AR-5,directory,sangeeta.more,GCL-0140,Enabled; last logon 2026-08-17T04:45Z.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-012,DORMANT,AR-5,directory,varsha.kamble,GCL-0091,Enabled; never logged on; created 2026-07-10 (>30 days before review).,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-013,LEAVER_ENABLED,AR-1,vpn,aarti.deshpande,GCL-0181,Leaver exit 14-11-2026; VPN enabled=yes.,High,Disable within 1 working day.
+F-014,LEAVER_ENABLED,AR-1,vpn,harshad.shaikh,GCL-0182,Leaver exit 16-10-2026; VPN enabled=yes.,High,Disable within 1 working day.
+F-015,LEAVER_ENABLED,AR-1,vpn,madhuri.gavade,GCL-0037,Leaver exit 30-09-2026; VPN enabled=yes.,High,Disable within 1 working day.
+F-016,POST_EXIT_ACTIVITY,AR-2,vpn,aarti.deshpande,GCL-0181,VPN sessions VS100227 start 2026-11-14T19:05Z (15 Nov 00:35 IST) and VS100247 start 2026-11-21T16:40Z after exit 14-11-2026.,Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-017,CONTRACTOR_EXPIRED,AR-3,vpn,ext.kailas.sawant,CTR-12,Contractor access_end 15-11-2026; VPN enabled=yes.,High,Disable within 1 working day and tell the sponsor.
+F-018,UNMATCHED_ACCOUNT,AR-6,vpn,r.kulkarni,,Enabled VPN account; username r.kulkarni matches no directory username.,High,Disable within 1 working day unless an owner is found and recorded.
+F-019,DORMANT,AR-5,vpn,tushar.hegde,GCL-0166,Enabled; no VPN session in vpn_sessions.csv since 1 Sep 2026.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-020,EXCESS_ROLE,AR-4,vpn,ajay.chavan,GCL-0086,Marketing Executive holds VPN group admin; matrix allows staff.,Medium,Remove the extra roles within 5 working days.
+F-021,LEAVER_ENABLED,AR-1,booking_console,pallavi.hiremath@ghatpath.example,GCL-0049,Leaver exit 30-10-2026; status Locked counts as enabled.,High,Disable within 1 working day.
+F-022,LEAVER_ENABLED,AR-1,booking_console,ashwini.ghorpade@ghatpath.example,GCL-0138,Leaver exit 31-10-2026; status Active.,High,Disable within 1 working day.
+F-023,LEAVER_ENABLED,AR-1,booking_console,nikhil.ghorpade@ghatpath.example,GCL-0028,Leaver exit 14-08-2026; status Active.,High,Disable within 1 working day.
+F-024,POST_EXIT_ACTIVITY,AR-2,booking_console,ashwini.ghorpade@ghatpath.example,GCL-0138,last_login_ist 02-11-2026 10:12 after exit 31-10-2026.,Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-025,CONTRACTOR_EXPIRED,AR-3,booking_console,ext.seema.pujari@ghatpath.example,CTR-04,Contractor access_end 31-10-2026; status Active.,High,Disable within 1 working day and tell the sponsor.
+F-026,UNMATCHED_ACCOUNT,AR-6,booking_console,training01@ghatpath.example,,Enabled staff account; no employee or contractor match.,High,Disable within 1 working day unless an owner is found and recorded.
+F-027,UNMATCHED_ACCOUNT,AR-6,booking_console,nikhil.more@ghatpathcoaches.example,,Enabled staff account; no employee or contractor match.,High,Disable within 1 working day unless an owner is found and recorded.
+F-028,DORMANT,AR-5,booking_console,aarti.chavan@ghatpath.example,GCL-0176,Enabled; last login 29-07-2026 10:05 IST.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-029,DORMANT,AR-5,booking_console,smita.kore@ghatpath.example,GCL-0043,Enabled (Locked); last login 11-08-2026 15:35 IST.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-030,EXCESS_ROLE,AR-4,booking_console,ajay.chavan@ghatpath.example,GCL-0086,Marketing Executive holds user_admin; matrix allows report_viewer.,Medium,Remove the extra roles within 5 working days.
+F-031,EXCESS_ROLE,AR-4,booking_console,ashwini.jagtap@ghatpath.example,GCL-0116,Call Centre Team Lead holds refund_initiator; matrix allows agent;refund_approver;report_viewer.,Medium,Remove the extra roles within 5 working days.
+F-032,EXCESS_ROLE,AR-4,booking_console,kedar.chougule@ghatpath.example,GCL-0036,Route Planner (title changed 17-08-2026) holds agent;refund_approver; matrix allows route_planner;report_viewer.,Medium,Remove the extra roles within 5 working days.
+F-033,EXCESS_ROLE,AR-4,booking_console,manisha.mane@ghatpath.example,GCL-0198,Booking Agent holds refund_approver; matrix allows agent;refund_initiator.,Medium,Remove the extra roles within 5 working days.
+F-034,EXCESS_ROLE,AR-4,booking_console,varsha.kamble@ghatpath.example,GCL-0091,Booking Agent holds report_viewer; matrix allows agent;refund_initiator.,Medium,Remove the extra roles within 5 working days.
+F-035,LEAVER_ENABLED,AR-1,finance,GCL0182,GCL-0182,Leaver exit 16-10-2026; active=Y.,High,Disable within 1 working day.
+F-036,DORMANT,AR-5,finance,GCL0102,GCL-0102,Enabled active=Y; last_login 2026-06-30 06:15Z.,Low,Ask the manager to confirm the need; disable if there is no reply in 10 working days.
+F-037,UNMATCHED_ACCOUNT,AR-6,finance,GCL0999,,Enabled named account; user_code GCL0999 matches no employee.,High,Disable within 1 working day unless an owner is found and recorded.
+F-038,EXCESS_ROLE,AR-4,finance,GCL0040,GCL-0040,Depot Supervisor holds ap_clerk|payment_creator; matrix allows none.,Medium,Remove the extra roles within 5 working days.
+F-039,EXCESS_ROLE,AR-4,finance,GCL0084,GCL-0084,Accounts Executive holds admin; matrix allows ap_clerk|payment_creator|gl_viewer.,Medium,Remove the extra roles within 5 working days.
+F-040,EXCESS_ROLE,AR-4,finance,GCL0093,GCL-0093,Accounts Executive holds payment_approver; matrix allows ap_clerk|payment_creator|gl_viewer.,Medium,Remove the extra roles within 5 working days.
+F-041,UNREGISTERED_SERVICE,AR-7,directory,svc-gps-import,,Enabled service account not in service_accounts_register.csv.,Medium,Register with an owner within 5 working days or disable.
+F-042,ORPHANED_OWNER,AR-8,directory,svc-kiosk-sync,GCL-0148,Registered owner GCL-0148 is a leaver (exit 15-07-2026).,Medium,Assign a new owner within 5 working days.
+F-043,UNREGISTERED_SERVICE,AR-7,booking_console,relief.counter@ghatpath.example,,Enabled shared account not in service_accounts_register.csv.,Medium,Register with an owner within 5 working days or disable.
+F-044,UNREGISTERED_SERVICE,AR-7,finance,ACCTSHARED,,Enabled shared login in finance; shared logins are never allowed in finance.,Medium,Register with an owner within 5 working days or disable. In finance replace the shared login with named accounts.
+F-045,SOD_CONFLICT,SOD-1,finance,GCL0093,GCL-0093,Holds payment_creator and payment_approver.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-046,SOD_CONFLICT,SOD-2,finance,GCL0013,GCL-0013,Holds vendor_master and payment_approver.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-047,SOD_CONFLICT,SOD-3,booking_console,ashwini.jagtap@ghatpath.example,GCL-0116,Holds refund_initiator and refund_approver.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-048,SOD_CONFLICT,SOD-3,booking_console,manisha.mane@ghatpath.example,GCL-0198,Holds refund_initiator and refund_approver.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-049,SOD_CONFLICT,SOD-4,booking_console+finance,Aarti.bhosale@ghatpath.example; GCL0053,GCL-0053,Holds booking refund_approver and finance payment_creator.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
+F-050,SOD_CONFLICT,SOD-4,booking_console+finance,madhuri.lokhande@ghatpath.example; GCL0088,GCL-0088,Holds booking refund_approver and finance payment_creator.,High,"Remove one of the two roles, or record a signed exception with a compensating control."
